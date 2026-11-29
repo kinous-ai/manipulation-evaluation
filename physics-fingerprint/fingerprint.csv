@@ -1,0 +1,35 @@
+axis,policy,level,success_pct,episodes
+Centre-of-mass offset (cm),pi0,0,100,50
+Centre-of-mass offset (cm),pi0,1,96,50
+Centre-of-mass offset (cm),pi0,2,92,50
+Centre-of-mass offset (cm),pi0,3,62,50
+Centre-of-mass offset (cm),pi0,4,28,50
+Centre-of-mass offset (cm),OpenVLA,0,80,10
+Centre-of-mass offset (cm),OpenVLA,1,60,10
+Centre-of-mass offset (cm),OpenVLA,3,30,10
+Centre-of-mass offset (cm),OpenVLA,4,0,10
+Restitution,pi0,0,100,50
+Restitution,pi0,0.3,90,50
+Restitution,pi0,0.5,66,50
+Restitution,pi0,0.7,0,50
+Restitution,OpenVLA,0,80,10
+Restitution,OpenVLA,0.3,80,10
+Restitution,OpenVLA,0.7,0,10
+Mass (× nominal),pi0,1,100,50
+Mass (× nominal),pi0,2,100,50
+Mass (× nominal),pi0,5,90,50
+Mass (× nominal),pi0,10,88,50
+Mass (× nominal),pi0,20,84,50
+Mass (× nominal),OpenVLA,1,80,10
+Mass (× nominal),OpenVLA,2,80,10
+Mass (× nominal),OpenVLA,10,60,10
+Mass (× nominal),OpenVLA,20,70,10
+Friction (× nominal),pi0,1,100,50
+Friction (× nominal),pi0,0.5,96,50
+Friction (× nominal),pi0,0.25,98,50
+Friction (× nominal),pi0,0.1,98,50
+Friction (× nominal),pi0,0.05,98,50
+Friction (× nominal),OpenVLA,1,80,10
+Friction (× nominal),OpenVLA,0.5,80,10
+Friction (× nominal),OpenVLA,0.1,80,10
+Friction (× nominal),OpenVLA,0.05,50,10

@@ -1,0 +1,55 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[a4paper,margin=1.8cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{pdflscape}
+\usepackage[table]{xcolor}
+\usepackage{caption}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=black,urlcolor=blue!50!black}
+\renewcommand{\familydefault}{\sfdefault}
+\definecolor{hi}{HTML}{B15A20}
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+
+\title{\vspace{-1.2cm}\textbf{Manipulation Benchmark Atlas}\\[2pt]\large 159 robot-manipulation benchmarks, datasets, protocols and challenges}
+\author{Kinous Limited \quad \url{https://kinous.ai}}
+\date{November 2026}
+
+\begin{document}
+\maketitle
+\vspace{-0.5cm}
+
+\section*{Scope and method}
+The atlas covers robot manipulation benchmarks, real-robot datasets, evaluation protocols, challenges and
+physical-reasoning suites, from the classics to work published up to November 2026. It was assembled in five slices
+(simulated benchmarks; real-robot data and benchmarks; physical reasoning and robustness; contact-rich, tactile and
+audio; dexterous, bimanual and deformable), each searched and read separately, then merged into 159 unique entries;
+153 papers were downloaded and read. Every entry records what it measures, its task families and scale, a difficulty
+judgement (1--5, where 5 is unsolved by current methods), the arms, end effectors and sensors it uses, whether it can
+be run on real hardware, which physical properties it varies, any adaptation protocol and any human baseline. Fields
+not stated in the sources are marked unknown. The flags in the table (physics varied, adaptation, human baseline) are
+derived from each entry's text and are indicative: a dataset recorded on many different objects can count as
+``varying physics'' without controlling it. All fields and links are in \texttt{catalogue.csv}.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.6\linewidth]{figures/realism.pdf}
+\caption{Entries per slice, by whether they can be run on real hardware.}
+\end{figure}
+
+\clearpage
+\begin{landscape}
+\section*{Catalogue}
+{\scriptsize Columns: Phys = varies a physical property; Adapt = adaptation or lifelong protocol; Human = human
+baseline; Real = can be run on real hardware; Diff = difficulty 1--5. Flags are derived from each entry's text and
+are indicative.}
+{\scriptsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.1}
+\input{atlas_tables.tex}}
+\end{landscape}
+\end{document}

@@ -1,0 +1,179 @@
+\subsection*{Simulated benchmarks (33)}
+\begin{longtable}{@{}p{3.6cm}p{0.7cm}p{1.6cm}p{3.6cm}p{3.4cm}p{1.1cm}ccccp{0.5cm}@{}}
+\toprule Name & Year & Kind & Arms $\cdot$ end effectors & Sensors & Sim/real & Phys & Adapt & Human & Real & Diff\\ \midrule \endhead
+\textbf{Genie Sim 3.0 (AgiBot) benchmark} & 2026 & sim bench & AgiBot Genie G1, Genie G2 +1 $\cdot$ parallel-jaw (omnipicker, zhixing), dexterous hand (omnihands, Inspire) & multi-camera RGB(-D), fisheye, lidar +1 & sim+real &  &  &  & \textbullet & 3 \\
+\textbf{MobileManiBench} & 2026 & sim bench & mobile parallel-gripper robot, mobile dexterous-hand robot $\cdot$ parallel-jaw, dexterous hand & head RGB-D + segmentation, right-wrist RGB-D + segmentation, proprioception & sim &  &  &  &  & 3 \\
+\textbf{RoboCasa365} & 2026 & sim bench & Franka Panda on Omron mobile base $\cdot$ parallel-jaw & RGB wrist, RGB left third-person, RGB right third-person +1 & sim+real &  & \textbullet &  & \textbullet & 4 \\
+\textbf{VISER} & 2026 & sim bench & Google Robot, WidowX $\cdot$ parallel-jaw & RGB third-person & sim+real &  &  &  & \textbullet & 3 \\
+\textbf{VLA physical-property probe} & 2026 & sim bench & Franka Panda (LIBERO) $\cdot$ parallel-jaw & as LIBERO & sim & \textbullet &  &  &  & 4 \\
+\textbf{BEHAVIOR Challenge} & 2025 & challenge & bimanual wheeled mobile manipulator (widely reported as Galaxea R1 Pro; not confirmed on fetched pages) $\cdot$ parallel-jaw & RGB, depth, instance segmentation +1 & sim &  &  &  &  & 5 \\
+\textbf{GR00T N1 simulation suites} & 2025 & sim bench & Franka Panda (mobile, RoboCasa), bimanual Panda +1 $\cdot$ parallel-jaw, dexterous hand & RGB third-person, RGB wrist/egocentric, proprioception & sim+real &  &  &  & \textbullet & 3 \\
+\textbf{INT-ACT} & 2025 & sim bench & WidowX $\cdot$ parallel-jaw & RGB third-person & real+sim &  &  &  & \textbullet & 3 \\
+\textbf{MIKASA-Robo} & 2025 & sim bench & Franka Panda (sim), SO-101 (real tasks) $\cdot$ parallel-jaw & RGB base 128x128, RGB wrist 128x128, proprioception/state & sim+real &  & \textbullet &  & \textbullet & 4 \\
+\textbf{REALM} & 2025 & sim bench & Franka Panda (DROID platform; controller re-implemented to match DROID) $\cdot$ parallel-jaw & RGB third-person, RGB wrist (DROID-style) & real+sim & \textbullet &  &  & \textbullet & 4 \\
+\textbf{RobotArena-infinity} & 2025 & sim bench & embodiments of source datasets (DROID Franka, Bridge WidowX, others) $\cdot$ parallel-jaw & RGB third-person (single view; multi-view future work) & real+sim &  &  &  & \textbullet & 3 \\
+\textbf{RoboTwin} & 2025 & sim bench & AgileX COBOT Magic (ALOHA-style dual-arm) $\cdot$ parallel-jaw & 4x RealSense D435 RGB-D (head, front, two wrists) in real; matching sim cameras; point clouds & sim+real &  &  &  & \textbullet & 3 \\
+\textbf{RoboVerse / MetaSim} & 2025 & tool & Franka Panda, dexterous hands +3 $\cdot$ parallel-jaw, dexterous hand & RGB, depth, proprioception & sim+real &  &  &  & \textbullet & 2 \\
+\textbf{BEHAVIOR-1K / OmniGibson} & 2024 & sim bench & Tiago++ (bimanual mobile), Fetch +1 $\cdot$ parallel-jaw & RGB, depth, segmentation +4 & sim+real &  &  &  & \textbullet & 5 \\
+\textbf{ClevrSkills} & 2024 & sim bench & xArm 6 (default), Franka Panda $\cdot$ suction (vacuum), parallel-jaw & RGB base, RGB wrist, depth +2 & sim &  &  &  &  & 3 \\
+\textbf{GemBench} & 2024 & sim bench & Franka Panda (sim), UR5 (real experiments) $\cdot$ parallel-jaw & multi-view RGB-D -> point cloud, proprioception & sim+real &  &  &  & \textbullet & 3 \\
+\textbf{ManiSkill-HAB} & 2024 & sim bench & Fetch (mobile manipulator) $\cdot$ parallel-jaw & head RGB-D 128x128, arm RGB-D 128x128, proprioception & sim &  &  &  &  & 3 \\
+\textbf{ManiSkill3} & 2024 & tool & Franka Panda, xArm +7 $\cdot$ parallel-jaw, dexterous hand & RGB, depth, segmentation +3 & sim+real & \textbullet &  &  & \textbullet & 1 \\
+\textbf{RoboCasa} & 2024 & sim bench & Franka Panda on Omron mobile base, humanoids and quadrupeds with arms (cross-embodiment support) $\cdot$ parallel-jaw & RGB wrist, RGB left third-person, RGB right third-person +1 & sim &  &  &  &  & 3 \\
+\textbf{SimplerEnv} & 2024 & sim bench & Google Robot (RT-1 platform), WidowX 250 $\cdot$ parallel-jaw & RGB third-person (single camera) & real+sim &  &  &  & \textbullet & 2 \\
+\textbf{VLABench} & 2024 & sim bench & Franka Panda (default), dual-arm +1 $\cdot$ parallel-jaw & multi-view RGB, depth/point cloud, proprioception & sim &  &  &  &  & 4 \\
+\textbf{ARNOLD} & 2023 & sim bench & Franka Panda $\cdot$ parallel-jaw & RGB-D 5 cameras (front, base, left, wrist x2), proprioception & sim+real &  &  &  & \textbullet & 3 \\
+\textbf{HomeRobot OVMM} & 2023 & sim bench & Hello Robot Stretch (with DexWrist) $\cdot$ parallel-jaw (compliant) & RGB-D head, proprioception, GT/predicted segmentation & sim+real &  &  &  & \textbullet & 4 \\
+\textbf{ManiSkill2} & 2023 & sim bench & Franka Panda, mobile Panda (single/dual arm) $\cdot$ parallel-jaw & RGB-D, point cloud, proprioception +1 & sim & \textbullet &  &  &  & 3 \\
+\textbf{RoboGen} & 2023 & tool & Franka Panda, mobile Franka +2 $\cdot$ parallel-jaw & RGB-D / point cloud (task dependent) & sim &  &  &  &  & ? \\
+\textbf{CALVIN} & 2022 & sim bench & Franka Panda $\cdot$ parallel-jaw & RGB static, depth static, RGB gripper (wrist) +3 & sim &  &  &  &  & 2 \\
+\textbf{VIMA-Bench} & 2022 & sim bench & UR5 $\cdot$ suction, spatula & RGB frontal, RGB top-down, object segmentation/bboxes & sim &  &  &  &  & 2 \\
+\textbf{Habitat 2.0 / Home Assistant Benchmark} & 2021 & sim bench & Fetch $\cdot$ suction-like magic grasp (abstracted) & head RGB-D 128x128, arm RGB-D 128x128, proprioception +1 & sim &  &  &  &  & 3 \\
+\textbf{iGibson 2.0} & 2021 & tool & Fetch, bimanual humanoid (VR avatar) $\cdot$ parallel-jaw, dexterous hand (VR avatar) & RGB-D, proprioception & sim &  &  &  &  & 3 \\
+\textbf{ManiSkill} & 2021 & sim bench & mobile base + Sciurus body + 1 or 2 Franka Panda arms $\cdot$ parallel-jaw & ego-centric panoramic RGB-D / point cloud, proprioception & sim & \textbullet &  &  &  & 3 \\
+\textbf{RLBench} & 2020 & sim bench & Franka Panda $\cdot$ parallel-jaw & RGB-D + segmentation over-the-shoulder stereo, RGB-D eye-in-hand, proprioception (joint angles, velocities, forces) & sim &  & \textbullet &  &  & 2 \\
+\textbf{robosuite} & 2020 & tool & Franka Panda, Sawyer +6 $\cdot$ parallel-jaw, dexterous hand (Inspire) +1 & RGB, depth, segmentation +2 & sim &  &  &  &  & 1 \\
+\textbf{Meta-World} & 2019 & sim bench & Sawyer $\cdot$ parallel-jaw & low-dim state (hand pos, object pos, goal), RGB optional & sim &  & \textbullet &  &  & 2 \\
+\bottomrule\end{longtable}
+\subsection*{Real-robot data \& benchmarks (25)}
+\begin{longtable}{@{}p{3.6cm}p{0.7cm}p{1.6cm}p{3.6cm}p{3.4cm}p{1.1cm}ccccp{0.5cm}@{}}
+\toprule Name & Year & Kind & Arms $\cdot$ end effectors & Sensors & Sim/real & Phys & Adapt & Human & Real & Diff\\ \midrule \endhead
+\textbf{ContactBench 1.0} & 2026 & real protocol & UR5e, UMI hand-held gripper (data) $\cdot$ parallel-jaw & RGB wrist, tactile (GelSight Mini), wrist force & real+sim & \textbullet &  &  & \textbullet & 5 \\
+\textbf{LeRobot community datasets} & 2026 & tool & SO-100/101, Koch v1.1 +4 $\cdot$ parallel-jaw (SO-101 single-DoF jaw) & RGB third-person, RGB wrist (often), proprioception (servo positions) +1 & real &  &  &  & \textbullet & 1 \\
+\textbf{ManipulationNet} & 2026 & real protocol & any (platform-agnostic) $\cdot$ any & not prescribed; submissions via mnet-client & real &  &  &  & \textbullet & 4 \\
+\textbf{RoboDojo} & 2026 & real protocol & ARX X5, AgileX Piper +1 $\cdot$ parallel-jaw & RGB-D head (Orbbec Gemini 335L), RGB-D wrist x2 (Gemini 305), proprioception & sim+real &  &  &  & \textbullet & 4 \\
+\textbf{AgiBot World} & 2025 & real data & AgiBot G1 dual-arm humanoid on mobile base $\cdot$ parallel-jaw, 6-DoF dexterous hand +1 & RGB-D head, fisheye (front x3, rear x2), RGB-D or fisheye wrist +2 & real &  &  &  & \textbullet & 3 \\
+\textbf{AutoEval} & 2025 & real protocol & WidowX 250 (BridgeData setup) $\cdot$ parallel-jaw & RGB third-person, proprioception & real &  &  &  & \textbullet & 2 \\
+\textbf{Galaxea Open-World Dataset} & 2025 & real data & Galaxea R1 Lite (mobile bimanual, 23-DoF) $\cdot$ parallel-jaw & RGB head stereo, RGB-D wrist (2x RealSense D405), proprioception & real &  & \textbullet &  & \textbullet & 3 \\
+\textbf{RoboArena} & 2025 & real protocol & Franka Panda (DROID platform) $\cdot$ parallel-jaw (Robotiq 2F-85) & RGB third-person, RGB wrist, proprioception & real &  &  &  & \textbullet & 3 \\
+\textbf{RoboChallenge} & 2025 & real protocol & UR5, Franka Panda +2 $\cdot$ parallel-jaw (Robotiq) & RGB-D (RealSense) main/top, RGB-D wrist, RGB-D side (single-arm) +1 & real &  &  &  & \textbullet & 3 \\
+\textbf{XDen-1K} & 2025 & object set & Franka Panda (CoM grasp study) $\cdot$ parallel-jaw & biplanar X-ray, 3D scans, joint torque (eval) & real+sim & \textbullet &  &  & \textbullet & 3 \\
+\textbf{DROID} & 2024 & real data & Franka Panda $\cdot$ parallel-jaw (Robotiq 2F-85) & RGB third-person (2x ZED 2 stereo), RGB wrist (ZED Mini stereo), depth (stereo) +2 & real &  &  &  & \textbullet & 3 \\
+\textbf{FMB: Functional Manipulation Benchmark} & 2024 & real protocol & Franka Panda $\cdot$ parallel-jaw & RGB multi-view, depth multi-view, RGB wrist +2 & real &  &  &  & \textbullet & 4 \\
+\textbf{Mobile ALOHA} & 2024 & real data & Mobile ALOHA (2x ViperX 300 on AgileX Tracer base) $\cdot$ parallel-jaw & RGB wrist x2, RGB top camera, proprioception +2 & real &  &  &  & \textbullet & 3 \\
+\textbf{RoboMIND} & 2024 & real data & Franka Panda, UR5e +2 $\cdot$ parallel-jaw, dexterous hand & RGB-D multi-view, proprioception, end-effector state & real+sim &  &  &  & \textbullet & 3 \\
+\textbf{ALOHA (ACT) bimanual teleoperation data} & 2023 & tool & ALOHA (2x ViperX 300 follower + 2x WidowX leader) $\cdot$ parallel-jaw & RGB third-person (top/front), RGB wrist x2, proprioception (joint positions) +1 & real &  &  &  & \textbullet & 3 \\
+\textbf{BridgeData V2} & 2023 & real data & WidowX 250 6-DoF $\cdot$ parallel-jaw & RGB third-person (fixed + randomized views), RGB wrist (subset), depth (subset) +1 & real &  &  &  & \textbullet & 2 \\
+\textbf{FurnitureBench} & 2023 & real protocol & Franka Panda $\cdot$ parallel-jaw (Franka hand) & RGB-D wrist (RealSense D435), RGB-D front, RGB-D rear +3 & real+sim &  &  &  & \textbullet & 4 \\
+\textbf{Open X-Embodiment} & 2023 & real data & Franka Panda, WidowX +8 $\cdot$ parallel-jaw, suction (some) +1 & RGB third-person, RGB wrist (subset), depth (subset) +2 & real &  &  &  & \textbullet & 2 \\
+\textbf{Real Robot Challenge (TriFinger) 2020-2022} & 2023 & challenge & TriFinger / TriFingerPro (3x 3-DoF fingers) $\cdot$ three-finger (rigid fingertips) & RGB third-person x3 (object pose tracking), proprioception incl. joint torques, fingertip push/contact sensors & sim+real &  &  &  & \textbullet & 4 \\
+\textbf{SceneReplica} & 2023 & real protocol & Fetch mobile manipulator $\cdot$ parallel-jaw & RGB-D head, proprioception & real+sim &  &  &  & \textbullet & 2 \\
+\textbf{TOTO: Train Offline, Test Online} & 2023 & real protocol & Franka Panda $\cdot$ parallel-jaw & RGB-D (RealSense D435), proprioception & real &  &  &  & \textbullet & 3 \\
+\textbf{RB2: Ranking-Based Robotics Benchmark} & 2022 & real protocol & Franka Panda (commodity arm suggested) $\cdot$ parallel-jaw & RGB, proprioception & real &  &  &  & \textbullet & 3 \\
+\textbf{Collins et al. real-world dataset for benchmarking simulated} & 2019 & real data & Kinova arm $\cdot$ 3D-printed tool/none (non-prehensile) & motion capture (6-DoF object/arm pose), proprioception & real+sim & \textbullet &  &  & \textbullet & 2 \\
+\textbf{Amazon Picking / Robotics Challenge} & 2016 & challenge & team-specific (Baxter, PR2, UR, custom) $\cdot$ suction, parallel-jaw +1 & team-specific (RGB-D dominant) & real & \textbullet &  &  & \textbullet & 3 \\
+\textbf{YCB Object and Model Set + benchmarking protocols} & 2015 & object set & any $\cdot$ any & dataset: high-res RGB-D scans of objects; protocols do not prescribe sensors & real+sim & \textbullet &  &  & \textbullet & 2 \\
+\bottomrule\end{longtable}
+\subsection*{Physical reasoning \& robustness (29)}
+\begin{longtable}{@{}p{3.6cm}p{0.7cm}p{1.6cm}p{3.6cm}p{3.4cm}p{1.1cm}ccccp{0.5cm}@{}}
+\toprule Name & Year & Kind & Arms $\cdot$ end effectors & Sensors & Sim/real & Phys & Adapt & Human & Real & Diff\\ \midrule \endhead
+\textbf{CHAIN} & 2026 & phys. reasoning & none (abstract action API) $\cdot$ none & RGB render & sim &  & \textbullet &  &  & 5 \\
+\textbf{Do VLAs Understand and Adapt to the Objects They Handle?} & 2026 & sim bench & Franka Panda (LIBERO sim) $\cdot$ parallel-jaw & RGB third-person, RGB wrist, proprioception & sim & \textbullet &  &  &  & 4 \\
+\textbf{ESI-Bench} & 2026 & sim bench & simulated mobile manipulator (OmniGibson; robot model not verified) $\cdot$ unknown (high-level pick/place primitives) & RGB egocentric & sim & \textbullet & \textbullet & \textbullet &  & 4 \\
+\textbf{LIBERO-Agent} & 2026 & sim bench & Franka Panda (sim) $\cdot$ parallel-jaw & RGB head, RGB wrist, depth +1 & sim & \textbullet & \textbullet &  &  & 4 \\
+\textbf{ManiPhysicsBench} & 2026 & sim bench & Franka Panda (LIBERO), WidowX / Google Robot (SimplerEnv) $\cdot$ parallel-jaw & as LIBERO/SimplerEnv & sim & \textbullet &  &  &  & 4 \\
+\textbf{PhysicsLENS} & 2026 & phys. reasoning & none $\cdot$ none & RGB (generated video conditioned on real robot frames) & real & \textbullet &  &  & \textbullet & 4 \\
+\textbf{RoboTwin-Phys} & 2026 & sim bench & inherited from RoboTwin 2.0 (dual-arm; specific arm used in eval not stated) $\cdot$ parallel-jaw & as RoboTwin 2.0 (head + wrist cameras) & sim & \textbullet &  &  &  & 4 \\
+\textbf{Eva-VLA} & 2025 & sim bench & Franka Panda (sim) $\cdot$ parallel-jaw & RGB third-person & sim+real &  &  &  & \textbullet & 4 \\
+\textbf{IntPhys 2} & 2025 & phys. reasoning & none $\cdot$ none & RGB (rendered video) & sim &  &  & \textbullet &  & 5 \\
+\textbf{LIBERO-Plus} & 2025 & sim bench & Franka Panda (inherited from LIBERO) $\cdot$ parallel-jaw & RGB third-person, RGB wrist, proprioception & sim &  &  &  &  & 3 \\
+\textbf{LIBERO-PRO} & 2025 & sim bench & Franka Panda (sim) $\cdot$ parallel-jaw & RGB third-person, RGB wrist, proprioception & sim &  &  &  &  & 5 \\
+\textbf{PhysBench} & 2025 & phys. reasoning & none $\cdot$ none & RGB images/video (real, web and simulator-generated) & real+sim & \textbullet &  & \textbullet & \textbullet & 4 \\
+\textbf{Physics-IQ} & 2025 & phys. reasoning & none $\cdot$ none & RGB (real video, 3 views) & real &  &  &  & \textbullet & 5 \\
+\textbf{Robust Gymnasium} & 2025 & sim bench & Franka Panda, Sawyer and other robosuite arms +2 $\cdot$ parallel-jaw, dexterous hand & state (proprioception/object state) & sim & \textbullet &  &  &  & 3 \\
+\textbf{WorldModelBench} & 2025 & phys. reasoning & none $\cdot$ none & RGB video (generated) & real &  &  &  & \textbullet & 4 \\
+\textbf{ContPhy} & 2024 & phys. reasoning & none $\cdot$ none & RGB (rendered video) & sim & \textbullet &  & \textbullet &  & 3 \\
+\textbf{THE COLOSSEUM} & 2024 & sim bench & Franka Panda $\cdot$ parallel-jaw & RGB-D 4 cameras (incl. wrist), proprioception & sim+real & \textbullet &  &  & \textbullet & 3 \\
+\textbf{Factor World} & 2023 & sim bench & Sawyer (sim), real mobile manipulator (robot model not verified) $\cdot$ parallel-jaw & RGB third-person & sim+real &  &  &  & \textbullet & 2 \\
+\textbf{LIBERO} & 2023 & sim bench & Franka Panda (sim) $\cdot$ parallel-jaw & RGB third-person, RGB wrist, proprioception & sim &  & \textbullet &  &  & 1 \\
+\textbf{PhysObjects} & 2023 & object set & Franka Panda (real-robot planning eval) $\cdot$ parallel-jaw & RGB images & real &  &  &  & \textbullet & 2 \\
+\textbf{ComPhy} & 2022 & phys. reasoning & none $\cdot$ none & RGB (rendered video) & sim & \textbullet & \textbullet & \textbullet &  & 3 \\
+\textbf{CORA} & 2022 & sim bench & none (games), AI2-THOR agent (high-level actions) $\cdot$ none & RGB & sim &  & \textbullet &  &  & 3 \\
+\textbf{HORA} & 2022 & real protocol & Allegro hand $\cdot$ dexterous hand & proprioception & sim+real & \textbullet & \textbullet &  & \textbullet & 3 \\
+\textbf{Continual World} & 2021 & sim bench & Sawyer (sim) $\cdot$ parallel-jaw & state & sim &  & \textbullet &  &  & 3 \\
+\textbf{KitchenShift} & 2021 & sim bench & Franka Panda (sim) $\cdot$ parallel-jaw & RGB third-person, proprioception & sim &  &  &  &  & 3 \\
+\textbf{Physion} & 2021 & phys. reasoning & none $\cdot$ none & RGB (rendered video), depth/segmentation/normals available & sim & \textbullet &  & \textbullet &  & 3 \\
+\textbf{CLEVRER} & 2020 & phys. reasoning & none $\cdot$ none & RGB (rendered video) & sim &  &  &  &  & 2 \\
+\textbf{PHYRE} & 2019 & phys. reasoning & none $\cdot$ none & 2D image (top-down rendering) & sim &  & \textbullet &  &  & 3 \\
+\textbf{IntPhys} & 2018 & phys. reasoning & none $\cdot$ none & RGB + depth (rendered) & sim &  &  & \textbullet &  & 3 \\
+\bottomrule\end{longtable}
+\subsection*{Contact-rich, tactile \& audio (36)}
+\begin{longtable}{@{}p{3.6cm}p{0.7cm}p{1.6cm}p{3.6cm}p{3.4cm}p{1.1cm}ccccp{0.5cm}@{}}
+\toprule Name & Year & Kind & Arms $\cdot$ end effectors & Sensors & Sim/real & Phys & Adapt & Human & Real & Diff\\ \midrule \endhead
+\textbf{A-SLIP} & 2026 & real data & xArm7 $\cdot$ parallel-jaw (xArm gripper) with piezo-instrumented pads & audio (2-4 piezoelectric mics per gripper), OptiTrack (ground truth) & real & \textbullet &  &  & \textbullet & 3 \\
+\textbf{Behavioral Cloning for Robotic Connector Assembly} & 2026 & real data & UR5e $\cdot$ -- & F/T (model unknown), RGB fixed camera & real &  &  &  & \textbullet & 3 \\
+\textbf{Intrinsic AI for Industry Challenge (AIC) 2026 - cable/conne} & 2026 & challenge & UR5e $\cdot$ Robotiq Hand-E & F/T (ATI Axia80), RGB wrist (3x Basler) & sim+real & \textbullet &  &  & \textbullet & 4 \\
+\textbf{Multisensor quality inspection for robotic wire-harness asse} & 2026 & real data & -- $\cdot$ -- & audio (high-frequency acoustic; mic type unknown), F/T (unknown), proprioception & real &  &  &  & \textbullet & 2 \\
+\textbf{VibeAct} & 2026 & real data & xArm7 $\cdot$ dexterous hand (LEAP) & audio (8 piezo mics, 2 per fingertip, 48 kHz), point cloud, proprioception & real+sim &  &  &  & \textbullet & 4 \\
+\textbf{ForceVLA-Data} & 2025 & real data & Flexiv Rizon 7-DoF $\cdot$ parallel-jaw (Dahuan adaptive gripper) & F/T (6-axis; Flexiv-integrated per paper context, model unconfirmed), RGB-D third-person (RealSense D435, 30 FPS), RGB-D wrist (RealSense D415, 30 FPS) +1 & real &  &  &  & \textbullet & 3 \\
+\textbf{FreeTacMan} & 2025 & real data & AgileX Piper (6-DoF), Franka $\cdot$ parallel-jaw with visuo-tactile fingers & tactile (custom camera-based VBTS), RGB wrist, NOKOV mocap 240 Hz (pose) & real &  &  &  & \textbullet & 3 \\
+\textbf{ManiFeel} & 2025 & sim bench & Franka Panda / Research 3 $\cdot$ parallel-jaw with GelSight R1.5 finger & tactile (GelSight R1.5 RGB + force field via TacSL), RGB, proprioception & sim+real & \textbullet &  &  & \textbullet & 3 \\
+\textbf{REASSEMBLE} & 2025 & real data & Franka Research 3 $\cdot$ parallel-jaw (model not named) & F/T wrist (AIDIN AFT200-D80-C, 6-axis), audio (3 mics: 2 on external cameras, 1 OSA K1T wireless mic on gripper), event camera (DAVIS) +3 & real &  &  &  & \textbullet & 3 \\
+\textbf{Taccel} & 2025 & tool & various $\cdot$ VBTS fingertips (GelSight-type, 9DTact-type) & tactile (VBTS sim) & sim+real & \textbullet &  &  & \textbullet & ? \\
+\textbf{TacQuad / AnyTouch} & 2025 & real data & calibration platform + handheld $\cdot$ GelSight Mini, DIGIT +2 & tactile (4 VBTS types), RGB & real & \textbullet &  &  & \textbullet & 2 \\
+\textbf{Tactile MNIST} & 2025 & sim bench & free-floating sensor (sim), Franka Research 3 (real data) $\cdot$ GelSight Mini & tactile (GelSight Mini: Taxim or CycleGAN rendering, or depth), sensor pose & sim+real &  &  &  & \textbullet & 4 \\
+\textbf{WireFishing-M} & 2025 & real data & Franka Panda $\cdot$ dexterous hand (Allegro, 16 DoF) & tactile (DIGIT on fingertips), RGB-D third-person (Femto Mega), RGB (Azure Kinect) +3 & real & \textbullet &  &  & \textbullet & 3 \\
+\textbf{AutoMate} & 2024 & sim bench & Franka Panda $\cdot$ parallel-jaw & proprioception, RGB-D (perception-initialized deployment) & sim+real & \textbullet & \textbullet &  & \textbullet & 4 \\
+\textbf{Hearing Touch} & 2024 & real data & Franka Panda $\cdot$ parallel-jaw & audio (piezo contact microphones on gripper), RGB & real &  &  &  & \textbullet & 3 \\
+\textbf{ManiSkill-ViTac Challenge} & 2024 & challenge & 3-axis translation stage + rotary stage (not an arm) $\cdot$ parallel-jaw (Robotiq Hand-E) & tactile (2x GelSight Mini, marker-based), F/T (SRI M3813A 6-DoF), RGB-D (RealSense D415) & sim+real & \textbullet &  &  & \textbullet & 3 \\
+\textbf{ManiWAV} & 2024 & real data & UR5 $\cdot$ parallel-jaw (UMI fin-ray gripper) & audio (piezo contact microphone in finger, 48 kHz -> 16 kHz, via GoPro mic port), RGB wrist (GoPro) & real &  &  &  & \textbullet & 3 \\
+\textbf{SonicBoom} & 2024 & real data & Franka $\cdot$ end-effector link (PVC tube) & audio (6 contact microphones) & real &  &  &  & \textbullet & 3 \\
+\textbf{SonicSense} & 2024 & real data & custom 4-finger hand $\cdot$ dexterous hand (4 fingers, 1 DoF each) & audio (piezo contact mic per fingertip, 44.1 kHz) & real & \textbullet &  &  & \textbullet & 3 \\
+\textbf{TacSL} & 2024 & tool & Franka Panda $\cdot$ parallel-jaw with GelSight finger & tactile (GelSight-type RGB + force field), RGB wrist, proprioception & sim+real &  &  &  & \textbullet & 3 \\
+\textbf{TVL} & 2024 & phys. reasoning & none (handheld 3D-printed rig) $\cdot$ DIGIT & tactile (DIGIT), RGB webcam & real &  &  &  & \textbullet & 2 \\
+\textbf{IndustReal} & 2023 & sim bench & Franka Panda $\cdot$ parallel-jaw (stock Franka hand) & RGB-D wrist (Intel RealSense D435), proprioception & sim+real &  &  &  & \textbullet & 3 \\
+\textbf{ObjectFolder Real + ObjectFolder Benchmark} & 2023 & real data & Franka Panda $\cdot$ GelSight robotic finger & audio (PCB 376A32 free-field mic + impact hammer with force transducer), tactile (GelSight), RGB video +1 & real+sim & \textbullet &  &  & \textbullet & 3 \\
+\textbf{RH20T} & 2023 & real data & Flexiv Rizon, UR5 +2 $\cdot$ parallel-jaw (Dahuan AG95, Robotiq 2F-85, Franka hand) & RGB-D multi-view (8-10 global + 1-2 in-hand), proprioception incl. joint torque, 6-axis F/T at wrist (OptoForce / ATI Axia80 / Franka-estimated, 100 Hz) +2 & real &  &  &  & \textbullet & 3 \\
+\textbf{Factory} & 2022 & sim bench & Franka Panda $\cdot$ parallel-jaw & proprioception, simulated F/T (contact forces) available & sim &  &  &  &  & 3 \\
+\textbf{ObjectFolder 1.0 / 2.0} & 2022 & object set & n/a $\cdot$ n/a & simulated audio (modal impact sounds), simulated tactile (TACTO/Taxim GelSight), RGB & sim+real & \textbullet &  &  & \textbullet & 2 \\
+\textbf{Play it by Ear} & 2022 & real data & Franka Panda $\cdot$ parallel-jaw & audio (microphone on gripper), RGB & real+sim &  & \textbullet &  & \textbullet & 3 \\
+\textbf{Robothon Grand Challenge / internet-connected electronic tas} & 2022 & real protocol & various (team-supplied) $\cdot$ various & board-side electrical contact sensing (circuit closure), team sensors unprescribed & real &  &  & \textbullet & \textbullet & 3 \\
+\textbf{See, Hear, and Feel} & 2022 & real data & Franka Panda $\cdot$ parallel-jaw with GelSight fingers & audio (contact microphone), tactile (GelSight), RGB & real & \textbullet &  &  & \textbullet & 3 \\
+\textbf{TACTO} & 2022 & tool & any (PyBullet) $\cdot$ DIGIT/OmniTact fingertips & tactile (DIGIT, OmniTact sim) & sim+real &  &  &  & \textbullet & ? \\
+\textbf{Taxim} & 2022 & tool & n/a $\cdot$ GelSight & tactile (GelSight sim, optical + marker) & sim+real &  &  &  & \textbullet & ? \\
+\textbf{Touch and Go} & 2022 & phys. reasoning & none (human handheld) $\cdot$ handheld GelSight & tactile (GelSight), RGB egocentric video & real & \textbullet &  &  & \textbullet & 2 \\
+\textbf{NIST Assembly Task Boards} & 2020 & real protocol & any (platform-agnostic) $\cdot$ any & not prescribed & real &  &  &  & \textbullet & 4 \\
+\textbf{Siemens Robot Learning Challenge} & 2018 & challenge & -- $\cdot$ parallel-jaw & -- & real &  &  &  & \textbullet & 3 \\
+\textbf{Slip Detection with Combined Tactile and Visual Information} & 2018 & real data & UR5 $\cdot$ parallel-jaw (WSG-50, one GelSight finger) & tactile (GelSight), RGB (webcam on gripper) & real & \textbullet &  &  & \textbullet & 2 \\
+\textbf{The Feeling of Success} & 2017 & real data & Sawyer $\cdot$ parallel-jaw (Weiss WSG-50) with 2 GelSight fingers & tactile (2x GelSight), RGB & real & \textbullet &  &  & \textbullet & 2 \\
+\bottomrule\end{longtable}
+\subsection*{Dexterous, bimanual \& deformable (36)}
+\begin{longtable}{@{}p{3.6cm}p{0.7cm}p{1.6cm}p{3.6cm}p{3.4cm}p{1.1cm}ccccp{0.5cm}@{}}
+\toprule Name & Year & Kind & Arms $\cdot$ end effectors & Sensors & Sim/real & Phys & Adapt & Human & Real & Diff\\ \midrule \endhead
+\textbf{Bench2Dex} & 2026 & sim bench & 12 dexterous hands incl. Shadow, LEAP, Allegro, Ability, Schunk, Sharpa, Wuji (bimanual) $\cdot$ dexterous hand & RGB, simulated tactile images, proprioception +1 & sim &  &  &  &  & 4 \\
+\textbf{DexJoCo} & 2026 & sim bench & Franka Panda + Allegro hand $\cdot$ dexterous hand (Allegro, 16 DoF) & RGB third-person, proprioception & sim & \textbullet &  &  &  & 4 \\
+\textbf{DLO-Lab} & 2026 & sim bench & -- $\cdot$ -- & -- & ? & \textbullet &  &  & \textbullet & ? \\
+\textbf{RoboTacDex} & 2026 & real data & Unitree G1 $\cdot$ dexterous hand (model unknown; likely Dex3-1, unverified) & multi-view RGB, depth, tactile +1 & real &  &  &  & \textbullet & ? \\
+\textbf{WireCraft} & 2026 & sim bench & UR5 (real data), sim arm $\cdot$ parallel-jaw & RGB, proprioception & sim+real & \textbullet &  &  & \textbullet & 4 \\
+\textbf{DexMachina functional-retargeting benchmark} & 2025 & sim bench & 6 hands incl. Inspire, Allegro, Ability, Schunk, Shadow, XHand (floating, bimanual) $\cdot$ dexterous hand & state (sim) & sim & \textbullet &  &  &  & 4 \\
+\textbf{GR00T N1 simulation benchmarks} & 2025 & sim bench & Fourier GR-1 humanoid, Franka Panda (RoboCasa) +1 $\cdot$ dexterous hand (Fourier hands), parallel-jaw & RGB (egocentric), proprioception, language & sim+real &  & \textbullet &  & \textbullet & 4 \\
+\textbf{Humanoid Everyday} & 2025 & real data & Unitree G1 (Dex3-1 3-finger 7-DoF hands), Unitree H1 (INSPIRE 6-DoF hands) $\cdot$ dexterous hand & RGB-D (RealSense), LiDAR (Livox), tactile (Dex3-1 hands) +3 & real &  &  &  & \textbullet & 4 \\
+\textbf{ICRA 2024 Cloth Competition} & 2025 & challenge & dual UR5e $\cdot$ parallel-jaw & RGB-D (ZED 2i), wrist F/T (internal) & real & \textbullet &  &  & \textbullet & 4 \\
+\textbf{ManipTrans / DexManipNet} & 2025 & sim bench & Inspire hand (primary); also Shadow, Allegro, Ability hands etc. $\cdot$ dexterous hand & state (sim) & sim+real &  &  &  & \textbullet & 3 \\
+\textbf{RoboTwin 2.0} & 2025 & sim bench & Aloha-AgileX (COBOT Magic), ARX-X5 +3 $\cdot$ parallel-jaw & RGB head, RGB wrist, depth/point cloud +1 & sim+real &  & \textbullet &  & \textbullet & 4 \\
+\textbf{ARIA Robot Dexterity programme} & 2024 & challenge & -- $\cdot$ dexterous hand (new hardware) & tactile (programme theme) & real &  &  &  & \textbullet & ? \\
+\textbf{BiGym} & 2024 & sim bench & Unitree H1 humanoid (whole-body or bimanual mode) $\cdot$ parallel-jaw (Robotiq 2F-85 with actuated wrist) & RGB-D head, RGB-D left wrist, RGB-D right wrist +1 & sim &  &  &  &  & 4 \\
+\textbf{DexGraspNet 2.0} & 2024 & sim bench & LEAP hand on UR5 (real), Franka Panda (gripper comparison) $\cdot$ dexterous hand (LEAP, 16 DoF), parallel-jaw (comparison) & depth (single view, RealSense D435) & sim+real &  &  &  & \textbullet & 2 \\
+\textbf{DexMimicGen} & 2024 & sim bench & bimanual Franka Panda (grippers), bimanual Franka Panda + dexterous hands +1 $\cdot$ parallel-jaw, dexterous hand & RGB (agent/wrist views), proprioception & sim+real &  &  &  & \textbullet & 3 \\
+\textbf{GarmentLab} & 2024 & sim bench & Franka Panda, UR5 (suction) +2 $\cdot$ parallel-jaw, suction +1 & RGB-D, point cloud & sim+real & \textbullet &  &  & \textbullet & 4 \\
+\textbf{HumanoidBench} & 2024 & sim bench & Unitree H1 + 2 Shadow hands (primary), Unitree G1 +2 $\cdot$ dexterous hand (Shadow), parallel-jaw (option) & proprioception, egocentric RGB, whole-body tactile (MuJoCo touch grid) & sim &  &  &  &  & 5 \\
+\textbf{OakInk2} & 2024 & real data & human hands/body $\cdot$ human hand (MANO) & RGB 1 egocentric + 3 allocentric, mocap (labels) & real &  &  &  & \textbullet & 3 \\
+\textbf{ALOHA / ACT sim tasks} & 2023 & sim bench & ALOHA (2x ViperX 300 6-DoF follower arms, WidowX leaders) $\cdot$ parallel-jaw (custom fingers) & RGB top, RGB front, RGB wrist x2 +1 & real+sim &  &  &  & \textbullet & 2 \\
+\textbf{ARCTIC} & 2023 & real data & human hands $\cdot$ human hand (MANO) & RGB multi-view + egocentric, marker mocap (labels), contact (derived) & real &  &  &  & \textbullet & 3 \\
+\textbf{DexArt} & 2023 & sim bench & XArm6 (6 DoF) + Allegro hand $\cdot$ dexterous hand (Allegro, 16 DoF) & point cloud (simulated depth camera), proprioception & sim &  &  &  &  & 3 \\
+\textbf{FluidLab} & 2023 & sim bench & abstract tool effectors (cups, sticks, cones), real robot arm (sim2real demo; model not extracted) $\cdot$ tools held / abstract & particle state & sim+real & \textbullet &  &  & \textbullet & 4 \\
+\textbf{Bi-DexHands} & 2022 & sim bench & two Shadow hands (floating/fixed bases) $\cdot$ dexterous hand (Shadow, 24 DoF, 5-finger) & proprioception, object state, fingertip F/T (sim) +1 & sim & \textbullet & \textbullet &  &  & 3 \\
+\textbf{Cloth Funnels} & 2022 & sim bench & dual-arm UR5 (real) $\cdot$ parallel-jaw & RGB-D top-down & sim+real &  &  &  & \textbullet & 3 \\
+\textbf{DaXBench} & 2022 & sim bench & abstract pick-place macro actions, Kinova Gen3 (real rope demo) $\cdot$ abstract, parallel-jaw (real demo) & particle state, RGB, point cloud (real demo) & sim+real &  & \textbullet &  & \textbullet & 4 \\
+\textbf{DexGraspNet} & 2022 & object set & Shadow hand (floating) $\cdot$ dexterous hand (Shadow); code for Allegro and MANO grasps & none (grasp labels on meshes) & sim &  &  &  &  & 2 \\
+\textbf{OakInk} & 2022 & object set & human hands $\cdot$ human hand (MANO) & RGB multi-view, mocap (labels) & real &  &  &  & \textbullet & 2 \\
+\textbf{Visual Dexterity} & 2022 & real protocol & D'Claw 3-finger (9 Dynamixel DoF), custom 4-finger (12 DoF) $\cdot$ dexterous hand (low-cost, open-source) & depth (single camera), proprioception & sim+real & \textbullet &  &  & \textbullet & 4 \\
+\textbf{DexYCB} & 2021 & real data & human hands $\cdot$ human hand (MANO) & RGB-D multi-view (8 cameras) & real &  &  &  & \textbullet & 2 \\
+\textbf{PlasticineLab} & 2021 & sim bench & abstract rigid manipulators (spheres, capsules, rolling pin) $\cdot$ abstract tool primitives & particle state & sim & \textbullet &  &  &  & 4 \\
+\textbf{Benchmarking In-Hand Manipulation} & 2020 & real protocol & any (examples: Allegro hand, parallel gripper with extrinsic dexterity) $\cdot$ dexterous hand, parallel-jaw (with environment contacts) & object pose tracking & real &  &  &  & \textbullet & 3 \\
+\textbf{CausalWorld} & 2020 & sim bench & TriFinger (3-finger) $\cdot$ three-finger hand (rigid fingertips) & structured state, pixel: 3 RGB cameras around stage + goal images, proprioception & sim+real & \textbullet & \textbullet &  & \textbullet & 3 \\
+\textbf{HO-3D} & 2020 & real data & human hands $\cdot$ human hand (MANO) & RGB-D (1-5 cameras) & real &  &  &  & \textbullet & 2 \\
+\textbf{SoftGym} & 2020 & sim bench & abstract pickers / controlled cup, Sawyer or Franka (SoftGym-Robot) $\cdot$ picker (sphere grasp abstraction), parallel-jaw (robot variant) & RGB, reduced state, particle state & sim & \textbullet &  &  &  & 4 \\
+\textbf{TriFinger platform + Real Robot Challenge} & 2020 & challenge & TriFinger / TriFingerPro $\cdot$ three-fingered manipulator (3 fingers x 3 DoF = 9 DoF) & 3 RGB cameras, proprioception, fingertip F/T (TriFingerPro) +1 & real+sim &  &  &  & \textbullet & 4 \\
+\textbf{Dactyl} & 2018 & real protocol & Shadow Dexterous Hand (24 DoF, 20 tendon-actuated) $\cdot$ dexterous hand & 3 RGB cameras (vision pose), PhaseSpace mocap (fingertips), proprioception & sim+real & \textbullet & \textbullet &  & \textbullet & 4 \\
+\bottomrule\end{longtable}
